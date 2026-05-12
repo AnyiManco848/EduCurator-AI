@@ -1,0 +1,11 @@
+# Constantes globales del sistema: límites, valores por defecto y nombres fijos.
+
+DEFAULT_CHUNK_SIZE = 512
+DEFAULT_CHUNK_OVERLAP = 64
+DEFAULT_TOP_K = 5
+DEFAULT_SIMILARITY_THRESHOLD = 0.85
+MAX_FILE_SIZE_MB = 50
+ALLOWED_EXTENSIONS = {".pdf", ".docx", ".txt"}
+CONFIDENCE_HIGH = 0.8
+CONFIDENCE_MEDIUM = 0.5
+CONFIDENCE_LOW = 0.0
